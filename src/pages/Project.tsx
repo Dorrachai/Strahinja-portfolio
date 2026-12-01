@@ -104,7 +104,7 @@ const Project = () => {
 
           {/* Description */}
           <div className="md:col-span-2">
-            <p className="text-lg sm:text-xl md:text-2xl leading-relaxed text-muted-foreground">
+            <p className="text-lg sm:text-xl md:text-2xl leading-relaxed text-muted-foreground whitespace-pre-line">
               {project.description}
             </p>
 
