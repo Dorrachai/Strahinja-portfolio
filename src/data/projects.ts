@@ -149,9 +149,7 @@ export const projects: Project[] = [
     year: "2026",
     client: "In-Engine Audio Systems",
     description:
-      "A technical sound design project built in Unreal Engine with MetaSounds and Blueprints. Raycasts read the surrounding geometry in real time, allowing gunshot reverb, reflections and slapback delay to adapt automatically between outdoor spaces, rooms and corridors.
-
-The project focuses on responsive game audio, Blueprint logic and practical audio implementation.",
+      "A technical sound design project built in Unreal Engine with MetaSounds and Blueprints. Raycasts read the surrounding geometry in real time, allowing gunshot reverb, reflections and slapback delay to adapt automatically between outdoor spaces, rooms and corridors.\n\nThe project focuses on responsive game audio, Blueprint logic and practical audio implementation.",
     videoUrl: "https://www.youtube.com/watch?v=BcwoX3IQEq0", // Unreal sound system video
     coverImage: unrealPicture, // unreal picture — sits behind the big title
     images: [],
